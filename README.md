@@ -188,12 +188,16 @@
 </div>
 
 
- 
-
 ## 🏆 Certifications
 
-<a href="https://www.credly.com/badges/596a51cd-07c4-4c77-9b12-a4a7bf184820">
+<a href="https://credly.com">
   <img src="linux-unhatched.png" width="150" alt="Cisco Linux Essentials">
+</a>
+<a href="https://credly.com">
+  <img src="networking-basics.png" width="150" alt="Cisco Networking Basics">
+</a>
+<a href="https://credly.com">
+  <img src="aws-knowledge-cloud-essentials-training-badge.png" width="150" alt="AWS Knowledge: Cloud Essentials">
 </a>
 
 
