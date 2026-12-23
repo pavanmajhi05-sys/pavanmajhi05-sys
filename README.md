@@ -187,21 +187,29 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=pavanmajhi05-sys.pavanmajhi05-sys&"  />
 </div>
 
+<h2 align="center">🏆 Certifications</h2>
 
-## 🏆 Certifications
-<p align="left">
+<p align="center">
   <a href="https://www.credly.com/badges/596a51cd-07c4-4c77-9b12-a4a7bf184820">
-    <img src="linux-unhatched.png" width="150" alt="Cisco Linux Essentials">
+    <img src="linux-unhatched.png" width="145" alt="Cisco Linux Essentials">
   </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.credly.com/badges/804fbff5-d632-44e9-99e1-18095fdafc63">
-    <img src="networking-basics.png" width="150" alt="Cisco Networking Basics">
+    <img src="networking-basics.png" width="145" alt="Cisco Networking Basics">
   </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.credly.com/badges/f64aed4b-796f-4bb4-ad16-2868aceab7fa">
-    <img src="aws-knowledge-cloud-essentials-training-badge.png" width="150" alt="AWS Knowledge: Cloud Essentials">
+    <img src="aws-knowledge-cloud-essentials-training-badge.png" width="145" alt="AWS Knowledge: Cloud Essentials">
   </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://credly.com">
-    <img src="lfs101-introduction-to-linux.png" width="150" alt="LFS101: Introduction to Linux">
+    <img src="lfs101-introduction-to-linux.png" width="145" alt="LFS101: Introduction to Linux">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://credly.com">
+    <img src="building-ai-powered-search-with-mongodb-vector-sear.1.png" width="145" alt="Building AI-Powered Search with MongoDB Vector Search">
   </a>
 </p>
+
 
 
