@@ -189,15 +189,19 @@
 
 
 ## 🏆 Certifications
-
-<a href="https://credly.com">
-  <img src="linux-unhatched.png" width="150" alt="Cisco Linux Essentials">
-</a>
-<a href="https://credly.com">
-  <img src="networking-basics.png" width="150" alt="Cisco Networking Basics">
-</a>
-<a href="https://credly.com">
-  <img src="aws-knowledge-cloud-essentials-training-badge.png" width="150" alt="AWS Knowledge: Cloud Essentials">
-</a>
+<p align="left">
+  <a href="https://www.credly.com/badges/596a51cd-07c4-4c77-9b12-a4a7bf184820">
+    <img src="linux-unhatched.png" width="150" alt="Cisco Linux Essentials">
+  </a>
+  <a href="https://www.credly.com/badges/804fbff5-d632-44e9-99e1-18095fdafc63">
+    <img src="networking-basics.png" width="150" alt="Cisco Networking Basics">
+  </a>
+  <a href="https://www.credly.com/badges/f64aed4b-796f-4bb4-ad16-2868aceab7fa">
+    <img src="aws-knowledge-cloud-essentials-training-badge.png" width="150" alt="AWS Knowledge: Cloud Essentials">
+  </a>
+  <a href="https://credly.com">
+    <img src="lfs101-introduction-to-linux.png" width="150" alt="LFS101: Introduction to Linux">
+  </a>
+</p>
 
 
